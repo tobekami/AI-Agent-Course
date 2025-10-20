@@ -343,6 +343,7 @@ openai==1.85.0
     #   langchain-openai
     #   openai-agents
     #   semantic-kernel
+google-genai== 1.45.0
 openai-agents==0.0.17
     # via agents (pyproject.toml)
 openapi-core==0.19.5
